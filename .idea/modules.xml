@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/dev'/JAVA dev.iml" filepath="$PROJECT_DIR$/dev'/JAVA dev.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Book-DSA/Searching.iml" filepath="$PROJECT_DIR$/Book-DSA/Searching.iml" />
+      <module fileurl="file://$PROJECT_DIR$/practice.iml" filepath="$PROJECT_DIR$/practice.iml" />
+    </modules>
+  </component>
+</project>
