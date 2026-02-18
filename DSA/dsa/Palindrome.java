@@ -3,7 +3,7 @@ package dsa;
 public class Palindrome {
     public static void main(String[] args) {
 
-        isPalin(3122);
+        isPalin(121);
     }
     public static void isPalin(int num){
         int res=0;

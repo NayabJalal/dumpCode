@@ -1,3 +1,14 @@
-*
-!.gitignore
-!/java_dev
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Build
+build/
+.gradle/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
