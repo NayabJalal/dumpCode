@@ -1,7 +1,7 @@
 package javadev;
 
 interface HEH{
-    int add(int i , int j);
+    int add(int i , int j);//java automatically puts public and abstract here
 }
 
 

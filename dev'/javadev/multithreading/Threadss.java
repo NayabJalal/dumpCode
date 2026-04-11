@@ -1,4 +1,4 @@
-package javadev;
+package javadev.multithreading;
 
 class Hey extends Thread{
     public void run(){

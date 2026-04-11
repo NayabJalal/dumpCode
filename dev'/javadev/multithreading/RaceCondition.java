@@ -31,9 +31,7 @@
 //    }
 //}
 //
-package javadev;
-
-import java.io.IOException;
+package javadev.multithreading;
 
 class Counter {
     int count;
